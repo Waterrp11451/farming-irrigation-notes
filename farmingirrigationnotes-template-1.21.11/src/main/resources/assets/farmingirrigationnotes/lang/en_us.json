@@ -1,0 +1,13 @@
+{
+  "itemGroup.farmingirrigationnotes": "Example Mod Tab",
+  "block.farmingirrigationnotes.example_block": "Example Block",
+  "item.farmingirrigationnotes.example_item": "Example Item",
+
+  "farmingirrigationnotes.configuration.title": "Farming Irrigation Notes Configs",
+  "farmingirrigationnotes.configuration.section.farmingirrigationnotes.common.toml": "Farming Irrigation Notes Configs",
+  "farmingirrigationnotes.configuration.section.farmingirrigationnotes.common.toml.title": "Farming Irrigation Notes Configs",
+  "farmingirrigationnotes.configuration.items": "Item List",
+  "farmingirrigationnotes.configuration.logDirtBlock": "Log Dirt Block",
+  "farmingirrigationnotes.configuration.magicNumberIntroduction": "Magic Number Text",
+  "farmingirrigationnotes.configuration.magicNumber": "Magic Number"
+}

@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "farming-irrigation-notes",
+	"version": "${version}",
+	"name": "Farming Irrigation Notes",
+	"description": "This is a mod for better irrigation",
+	"authors": [
+		"Waterrp11451"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/farming-irrigation-notes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.waterrp11451.farmingirrigationnotes.FarmingIrrigationNotes"
+		],
+		"client": [
+			"net.waterrp11451.farmingirrigationnotes.FarmingIrrigationNotesClient"
+		],
+		"fabric-datagen": [
+			"net.waterrp11451.farmingirrigationnotes.FarmingIrrigationNotesDataGenerator"
+		]
+	},
+	"mixins": [
+		"farming-irrigation-notes.mixins.json",
+		{
+			"config": "farming-irrigation-notes.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
