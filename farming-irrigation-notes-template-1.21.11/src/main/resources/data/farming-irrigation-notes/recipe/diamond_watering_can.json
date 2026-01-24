@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "i/i",
+    "iBi",
+    " i "
+  ],
+  "key": {
+    "i": "minecraft:diamond",
+    "/": "minecraft:stick",
+    "B": "minecraft:bucket"
+  },
+  "result": {
+    "count": 1,
+    "id": "farming-irrigation-notes:diamond_watering_can"
+  }
+}

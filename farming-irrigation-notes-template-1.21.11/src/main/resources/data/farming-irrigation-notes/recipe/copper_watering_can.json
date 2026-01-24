@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "i/i",
+    "iBi",
+    " i "
+  ],
+  "key": {
+    "i": "minecraft:copper_ingot",
+    "/": "minecraft:stick",
+    "B": "minecraft:bucket"
+  },
+  "result": {
+    "count": 1,
+    "id": "farming-irrigation-notes:copper_watering_can"
+  }
+}

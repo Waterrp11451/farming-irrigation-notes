@@ -1,0 +1,8 @@
+{
+  "item.farming-irrigation-notes.copper_watering_can": "Copper Watering Can",
+  "item.farming-irrigation-notes.iron_watering_can": "Iron Watering Can",
+  "item.farming-irrigation-notes.diamond_watering_can": "Diamond Watering Can",
+  "item.farming-irrigation-notes.netherite_watering_can": "Netherite Watering Can",
+  "item.farming-irrigation-notes.watering_can.current_water_amount.info": "You can water for %1$s times",
+  "itemGroup.farming-irrigation-notes": "Farming Irrigation Notes"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "farming-irrigation-notes:item/diamond_watering_can"
+  }
+}
