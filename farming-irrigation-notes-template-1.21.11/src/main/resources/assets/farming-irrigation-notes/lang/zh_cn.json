@@ -1,0 +1,8 @@
+{
+  "item.farming-irrigation-notes.copper_watering_can": "铜喷壶",
+  "item.farming-irrigation-notes.iron_watering_can": "铁喷壶",
+  "item.farming-irrigation-notes.diamond_watering_can": "钻石喷壶",
+  "item.farming-irrigation-notes.netherite_watering_can": "下界合金喷壶",
+  "item.farming-irrigation-notes.watering_can.current_water_amount.info": "你可以再使用 %1$s 次",
+  "itemGroup.farming-irrigation-notes": "农场灌溉手册"
+}
