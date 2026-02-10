@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ii",
+    "i/",
+    "i/"
+  ],
+  "key": {
+    "i": "minecraft:iron_ingot",
+    "/": "minecraft:stick"
+  },
+  "result": {
+    "id": "farming-irrigation-notes:iron_reaphook",
+    "count": 1
+  }
+}

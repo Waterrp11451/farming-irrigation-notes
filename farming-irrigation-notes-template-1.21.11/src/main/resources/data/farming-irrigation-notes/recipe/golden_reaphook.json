@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ii",
+    "i/",
+    "i/"
+  ],
+  "key": {
+    "i": "minecraft:gold_ingot",
+    "/": "minecraft:stick"
+  },
+  "result": {
+    "id": "farming-irrigation-notes:golden_reaphook",
+    "count": 1
+  }
+}

@@ -6,13 +6,12 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.util.ParticleUtils;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.BucketItem;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.ClipContext;
@@ -25,6 +24,7 @@ import net.minecraft.world.level.block.BucketPickup;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.level.material.Fluid;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
@@ -62,6 +62,7 @@ public abstract class WateringCan extends Item {
             if (!level.isClientSide()) {
                 if (current_water_amount > 0) {
                     itemStack.causeUseVibration(useOnContext.getPlayer(), GameEvent.ITEM_INTERACT_FINISH);
+                    itemStack.hurtAndBreak(1, (LivingEntity)player, useOnContext.getHand().asEquipmentSlot());
                     level.levelEvent(1505, blockPos, 15);
                     current_water_amount -= 1;
                     itemStack.set(ModComponents.CURRENT_WATER_AMOUNT, current_water_amount);
@@ -85,11 +86,17 @@ public abstract class WateringCan extends Item {
             if (this.content == Fluids.EMPTY) {
                 BlockState blockState = level.getBlockState(blockPos2);
                 Block block = blockState.getBlock();
-                if (block instanceof BucketPickup) {
-                    if (!level.isClientSide()) {
-                        // 接水时重置为当前实例的最大水量
-                        itemStack.set(ModComponents.CURRENT_WATER_AMOUNT, this.waterAmountMax);
-                        return InteractionResult.SUCCESS;
+                FluidState fluidState = blockState.getFluidState();
+                if (fluidState.is(FluidTags.WATER) && fluidState.isSource()){
+                    //判断接到的液体是否为水
+                    if (block instanceof BucketPickup) {
+                        if (!level.isClientSide()) {
+                            // 接水时重置为当前实例的最大水量
+                            itemStack.set(ModComponents.CURRENT_WATER_AMOUNT, this.waterAmountMax);
+                            itemStack.hurtAndBreak(1, (LivingEntity)player, useOnContext.getHand().asEquipmentSlot());
+                            return InteractionResult.SUCCESS;
+
+                        }
                     }
                 }
             }

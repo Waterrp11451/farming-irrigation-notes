@@ -3,6 +3,14 @@
   "item.farming-irrigation-notes.iron_watering_can": "铁喷壶",
   "item.farming-irrigation-notes.diamond_watering_can": "钻石喷壶",
   "item.farming-irrigation-notes.netherite_watering_can": "下界合金喷壶",
+  "item.farming-irrigation-notes.golden_watering_can": "金喷壶",
   "item.farming-irrigation-notes.watering_can.current_water_amount.info": "你可以再使用 %1$s 次",
-  "itemGroup.farming-irrigation-notes": "农场灌溉手册"
+  "itemGroup.farming-irrigation-notes": "农场灌溉手册",
+  "item.farming-irrigation-notes.reaphook.durability": "你可以再使用 %1$s 次",
+  "item.farming-irrigation-notes.reaphook.harvest_radius": "收割半径：%1$s",
+  "item.farming-irrigation-notes.iron_reaphook": "铁镰刀",
+  "item.farming-irrigation-notes.golden_reaphook": "金镰刀",
+  "item.farming-irrigation-notes.copper_reaphook": "铜镰刀",
+  "item.farming-irrigation-notes.diamond_reaphook": "钻石镰刀",
+  "item.farming-irrigation-notes.netherite_reaphook": "下界合金镰刀"
 }
